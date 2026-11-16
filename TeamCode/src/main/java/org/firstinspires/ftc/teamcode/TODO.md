@@ -50,10 +50,7 @@ the launcher or filling in Q2 TeleOp.
 - [ ] Final controller map (driver + operator), pre-match alliance selection
 
 ## Launcher
-- [x] Flywheel velocity control in `Launcher.periodic()` (`setFlywheelVelocity`, `isFlywheelAtSpeed`)
-- [ ] Tune with `Launcher PID Tuner` (KS/KV sweep, then KP, then shot recovery; procedure in
-  `OpMode/tuning/TUNING.md`), copy values back into `SubsystemConstants.Launcher`
-- [ ] X-wheel / transfer behavior
+Not started.
 
 ## Intake
 Stays on fixed powers for now (`NECTAR_POWER` / `POLLEN_POWER`).
