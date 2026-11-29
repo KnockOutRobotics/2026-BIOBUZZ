@@ -18,7 +18,7 @@ import org.firstinspires.ftc.teamcode.ivy.Subsystem;
 import org.firstinspires.ftc.teamcode.maths.PIDcontroller;
 import org.firstinspires.ftc.teamcode.maths.mathsOperations;
 import org.firstinspires.ftc.teamcode.maths.swerveKinematics;
-import org.firstinspires.ftc.teamcode.teleop.SwerveTeleOpConfig;
+import org.firstinspires.ftc.teamcode.OpMode.Teleop.SwerveTeleOpConfig;
 import org.firstinspires.ftc.teamcode.utility.myDcMotorEx;
 
 import java.util.function.DoubleSupplier;
